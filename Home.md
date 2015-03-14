@@ -1,0 +1,1 @@
+The Scorched Moon wiki pages can be found [here](https://github.com/Scorched-Moon/site/wiki).
